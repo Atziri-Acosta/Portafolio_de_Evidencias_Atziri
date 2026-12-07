@@ -1,0 +1,90 @@
+{
+  "vm": [
+    {
+      "name": "Web-server",
+      "os": "Ubuntu 24.04",
+      "cpu": "2",
+      "ram": "4",
+      "disk": "20",
+      "ssh": "restricted",
+      "web": true,
+      "id": "mxdplr5vvb2hy3",
+      "status": "En ejecución"
+    }
+  ],
+  "apps": [
+    {
+      "name": "Portal-empresa ",
+      "runtime": "Node.js",
+      "version": "1.0.0",
+      "id": "mxdpnlqp2oeqwc",
+      "https": true,
+      "status": "Disponible"
+    }
+  ],
+  "users": [
+    {
+      "name": "Atziri Acosta ",
+      "email": "atziri.acosta@gmail.com",
+      "license": "Business Basic",
+      "mfa": true,
+      "id": "mxdq33kn38y0j3"
+    }
+  ],
+  "answers": {},
+  "tickets": {
+    "0": true,
+    "1": true,
+    "2": true
+  },
+  "logs": [
+    {
+      "time": "7/12/2026, 3:55:40 p.m.",
+      "msg": "Ticket resuelto: Aplicación sin desplegar"
+    },
+    {
+      "time": "7/12/2026, 3:55:35 p.m.",
+      "msg": "Ticket resuelto: Servidor expuesto a Internet"
+    },
+    {
+      "time": "7/12/2026, 2:28:29 p.m.",
+      "msg": "Ticket resuelto: Cuenta sin protección"
+    },
+    {
+      "time": "7/12/2026, 2:28:22 p.m.",
+      "msg": "Usuario creado: Atziri Acosta "
+    },
+    {
+      "time": "7/12/2026, 2:16:55 p.m.",
+      "msg": "Ticket resuelto: Aplicación sin desplegar"
+    },
+    {
+      "time": "7/12/2026, 2:16:51 p.m.",
+      "msg": "app-https · Portal-empresa "
+    },
+    {
+      "time": "7/12/2026, 2:16:19 p.m.",
+      "msg": "Despliegue simulado: Portal-empresa "
+    },
+    {
+      "time": "7/12/2026, 2:15:17 p.m.",
+      "msg": "Ticket resuelto: Servidor expuesto a Internet"
+    },
+    {
+      "time": "7/12/2026, 2:15:09 p.m.",
+      "msg": "vm-toggle · Web-server"
+    },
+    {
+      "time": "7/12/2026, 2:15:07 p.m.",
+      "msg": "vm-toggle · Web-server"
+    },
+    {
+      "time": "7/12/2026, 2:15:04 p.m.",
+      "msg": "vm-ssh · Web-server"
+    },
+    {
+      "time": "7/12/2026, 2:14:52 p.m.",
+      "msg": "Instancia creada: Web-server"
+    }
+  ]
+}
